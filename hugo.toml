@@ -1,0 +1,58 @@
+baseURL = 'https://saramuracapsi.github.io/'
+languageCode = 'it-it'
+locale = 'it-IT'
+title = 'Dott.ssa Sara Muraca'
+theme = 'ananke'
+
+[params]
+favicon = '/favicon.svg'
+description = 'Psicologa a supporto di adulti e giovani adulti'
+author = 'Dott.ssa Sara Muraca'
+site_logo = '/images/logo_dottsaramuraca.jpeg'
+background_color_class = 'sara-header'
+body_classes = 'avenir bg-sara-cream sara-text'
+text_color = 'sara-text'
+
+[params.ananke]
+show_recent_posts = false
+custom_css = ['custom.css']
+
+[params.ananke.home]
+content_alignment = 'left'
+
+[[menus.main]]
+name = 'Home'
+pageRef = '/'
+weight = 10
+
+[[menus.main]]
+name = 'Formazione'
+pageRef = '/formazione/'
+weight = 20
+
+[[menus.main]]
+name = 'Aree di competenza'
+pageRef = '/aree-di-competenza/'
+weight = 30
+
+[[menus.main]]
+name = 'Prenota un primo colloquio'
+pageRef = '/prenota-un-primo-colloquio/'
+weight = 40
+
+[[menus.main]]
+name = 'Contatti'
+pageRef = '/contatti/'
+weight = 50
+
+[params.ananke.social.follow]
+networks = ['instagram', 'facebook', 'tiktok']
+
+[params.ananke.social.instagram]
+profilelink = 'https://www.instagram.com/dottoressasaramuraca/'
+
+[params.ananke.social.facebook]
+profilelink = 'https://www.facebook.com/people/Sara-Muraca'
+
+[params.ananke.social.tiktok]
+profilelink = 'https://www.tiktok.com/@dottoressasaramuraca'
