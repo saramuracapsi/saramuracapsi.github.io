@@ -1,0 +1,10 @@
+{{- $site := .page.Site -}}
+<a href="{{ $site.Home.RelPermalink }}" class="ananke-nav-brand {{ .classes.brand }}">
+  {{ with $site.Params.site_logo }}
+    <img src="{{ urls.RelURL . }}" class="w100 mw5-ns" alt="" aria-hidden="true">
+  {{ end }}
+  <span class="sara-brand-copy">
+    <span class="sara-brand-name">Dottoressa Sara Muraca</span>
+    <span class="sara-brand-role">Psicologa</span>
+  </span>
+</a>

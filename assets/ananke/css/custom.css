@@ -1,8 +1,8 @@
 :root {
   --sara-porcelain: #F9F7F3;
   --sara-camel: #BC9E81;
-  --sara-almond: #EDD8BE;
-  --sara-coffee: #71553F;
+  --sara-almond: #D8D6CC;
+  --sara-coffee: #4A3328;
   --sara-parchment: #F7F4EF;
 }
 
@@ -20,6 +20,21 @@
   background: linear-gradient(135deg, var(--sara-coffee) 0%, #907458 100%);
 }
 
+.is-home > header > .sara-header {
+  background: var(--sara-coffee);
+  padding-bottom: 0;
+}
+
+.sara-home-cover {
+  width: 100%;
+}
+
+.sara-home-cover img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
 .ananke-nav-brand img {
   width: auto;
   max-width: 86px;
@@ -30,6 +45,36 @@
   padding: 4px;
 }
 
+.ananke-nav-brand {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.sara-brand-copy {
+  display: flex;
+  flex-direction: column;
+  color: var(--sara-almond);
+  font-family: inherit;
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.sara-brand-name {
+  font-size: 1.9rem;
+}
+
+.sara-brand-role {
+  font-size: 1.15rem;
+  line-height: 1.2;
+}
+
+.ananke-socials a,
+.ananke-socials a:hover {
+  color: var(--sara-almond);
+  fill: currentColor;
+}
+
 .ananke-nav {
   border-bottom: 1px solid rgba(188, 158, 129, 0.55);
 }
@@ -38,12 +83,23 @@
 .ananke-nav-link,
 .ananke-nav-toggle,
 .ananke-nav-submenu-toggle {
-  color: var(--sara-porcelain) !important;
+  color: var(--sara-almond) !important;
 }
 
 .ananke-nav-link:hover,
 .ananke-nav-submenu-toggle:hover,
 .ananke-nav-brand:hover {
+  color: var(--sara-almond) !important;
+}
+
+.sara-header .white-90,
+.sara-header .white-80,
+.sara-header .white-70,
+.sara-header .light-silver,
+.cover .white-90,
+.cover .white-80,
+.cover .white-70,
+footer.sara-header a {
   color: var(--sara-almond) !important;
 }
 
@@ -79,5 +135,23 @@ footer.sara-header {
   .ananke-nav-brand img {
     max-width: 68px;
     max-height: 68px;
+  }
+
+  .sara-brand-name {
+    font-size: 1.5rem;
+  }
+
+  .sara-brand-role {
+    font-size: 1rem;
+  }
+}
+
+@media screen and (max-width: 30em) {
+  .sara-brand-name {
+    font-size: 1.3rem;
+  }
+
+  .sara-brand-role {
+    font-size: 0.9rem;
   }
 }

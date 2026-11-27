@@ -1,6 +1,8 @@
 +++
 title = "Home"
 description = "Psicologa a supporto di adulti e giovani adulti"
+home_cover = "/images/copertina-home.png"
+header_section_class = "dn"
 +++
 
 ## Sono la Dott.ssa Sara Muraca
