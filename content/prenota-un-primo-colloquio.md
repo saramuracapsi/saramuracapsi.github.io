@@ -8,3 +8,5 @@ Se desideri intraprendere un percorso di sostegno psicologico o semplicemente av
 Il primo incontro rappresenta uno spazio di conoscenza e ascolto, durante il quale potremo confrontarci sulle tue esigenze e valutare insieme la possibilità di iniziare un percorso.
 
 Scegli dal calendario il giorno e l’orario più adatti alle tue disponibilità.
+
+{{< calcom >}}
