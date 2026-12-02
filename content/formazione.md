@@ -12,4 +12,3 @@ Il percorso è stato arricchito da un tirocinio formativo presso uno studio clin
 ## Ulteriore formazione
 
 - Formazione come Facilitatrice Mindfulness.
-- Corso di formazione in Musicoterapia.
