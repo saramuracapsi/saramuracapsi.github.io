@@ -10,3 +10,5 @@ Il primo incontro rappresenta uno spazio di conoscenza e ascolto, durante il qua
 Scegli dal calendario il giorno e l’orario più adatti alle tue disponibilità.
 
 {{< calcom >}}
+
+{{< calcom-15min >}}
